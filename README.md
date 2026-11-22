@@ -49,9 +49,11 @@ The default JSON settings structure is as follows:
 ```json
 {
   "Shuttle": {
-    "SqlServerQueue": {
-      "ConnectionString": "connection-string",
-      "Schema": "dbo"
+    "Hopper": {
+      "SqlServerQueue": {
+        "ConnectionString": "connection-string",
+        "Schema": "dbo"
+      }
     }
   }
 }
