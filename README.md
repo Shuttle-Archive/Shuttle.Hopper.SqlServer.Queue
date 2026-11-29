@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This repository has been archived. `Shuttle.Hopper.SqlServer.Queue` has moved to the [Shuttle.Hopper](https://github.com/Shuttle/Shuttle.Hopper) mono-repo, where it is maintained in the [`Shuttle.Hopper.SqlServer.Queue`](https://github.com/Shuttle/Shuttle.Hopper/tree/master/Shuttle.Hopper.SqlServer.Queue) folder. Please open issues and pull requests there.
+
 # Shuttle.Hopper.SqlServer.Queue
 
 Sql Server implementation of the `ITransport` interface for use with Shuttle.Hopper.  Uses a table for each required queue.
